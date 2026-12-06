@@ -1,10 +1,10 @@
-import { BuilderComponent, RegisterCommand } from "@seedcord/gateway";
+import { BuilderComponent, RegisterCommand } from '@seedcord/gateway'
 
 @RegisterCommand()
-export class PingCommand extends BuilderComponent<"command"> {
+export class PingCommand extends BuilderComponent<'command'> {
   constructor() {
-    super("command");
+    super('command')
 
-    this.instance.setName("ping").setDescription("Check if the bot is alive");
+    this.instance.setName('ping').setDescription('Check if the bot is alive')
   }
 }

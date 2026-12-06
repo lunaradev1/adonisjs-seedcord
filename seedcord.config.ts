@@ -1,10 +1,10 @@
-import { join } from "node:path";
-import { defineConfig } from "seedcord";
+import { join } from 'node:path'
+import { defineConfig } from 'seedcord'
 
-const { dirname } = import.meta;
+const { dirname } = import.meta
 
 export default defineConfig({
-  root: join(dirname, "providers", "seedcord"),
-  instance: "seedcord_instance.ts",
+  root: join(dirname, 'providers', 'seedcord'),
+  instance: 'seedcord_instance.ts',
   vitePlugins: () => [],
-});
+})

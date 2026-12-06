@@ -9,17 +9,17 @@
 |
 */
 
-import { Env } from "@adonisjs/core/env";
+import { Env } from '@adonisjs/core/env'
 
-export default await Env.create(new URL("../", import.meta.url), {
-  NODE_ENV: Env.schema.enum(["development", "production", "test"] as const),
+export default await Env.create(new URL('../', import.meta.url), {
+  NODE_ENV: Env.schema.enum(['development', 'production', 'test'] as const),
   PORT: Env.schema.number(),
   APP_KEY: Env.schema.secret(),
-  APP_URL: Env.schema.string({ format: "url", tld: false }),
-  HOST: Env.schema.string({ format: "host" }),
+  APP_URL: Env.schema.string({ format: 'url', tld: false }),
+  HOST: Env.schema.string({ format: 'host' }),
   LOG_LEVEL: Env.schema.string(),
 
   // Discord environment variables
   BOT_TOKEN: Env.schema.secret(),
   TESTING_GUILD_IDS: Env.schema.string.optional(),
-});
+})

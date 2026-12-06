@@ -7,6 +7,6 @@
 |
 */
 
-import router from "@adonisjs/core/services/router";
+import router from '@adonisjs/core/services/router'
 
-router.get("/", () => "It works!");
+router.get('/', () => 'It works!')

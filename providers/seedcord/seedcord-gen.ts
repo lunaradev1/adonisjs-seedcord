@@ -18,4 +18,4 @@ declare module '@seedcord/gateway' {
     }
 }
 
-export {};
+export {}

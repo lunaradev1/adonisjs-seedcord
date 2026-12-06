@@ -1,5 +1,5 @@
-import app from "@adonisjs/core/services/app";
-import { defineConfig } from "@adonisjs/core/http";
+import app from '@adonisjs/core/services/app'
+import { defineConfig } from '@adonisjs/core/http'
 
 /**
  * The configuration settings used by the HTTP server
@@ -33,19 +33,19 @@ export const http = defineConfig({
      * The domain for which the cookie is valid.
      * Empty string means the cookie is valid for the current domain only.
      */
-    domain: "",
+    domain: '',
 
     /**
      * The path for which the cookie is valid.
      * '/' means the cookie is accessible for all routes.
      */
-    path: "/",
+    path: '/',
 
     /**
      * Maximum age of the cookie.
      * After this time, the cookie will expire.
      */
-    maxAge: "2h",
+    maxAge: '2h',
 
     /**
      * When true, the cookie is only accessible via HTTP(S) and not
@@ -63,6 +63,6 @@ export const http = defineConfig({
      * Controls when cookies are sent with cross-site requests.
      * 'lax' provides reasonable security while allowing some cross-site usage.
      */
-    sameSite: "lax",
+    sameSite: 'lax',
   },
-});
+})
