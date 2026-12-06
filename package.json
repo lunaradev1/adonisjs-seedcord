@@ -1,0 +1,86 @@
+{
+  "name": "adonisjs-seedcord-app",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "imports": {
+    "#controllers/*": "./app/controllers/*.js",
+    "#exceptions/*": "./app/exceptions/*.js",
+    "#models/*": "./app/models/*.js",
+    "#mails/*": "./app/mails/*.js",
+    "#services/*": "./app/services/*.js",
+    "#listeners/*": "./app/listeners/*.js",
+    "#generated/*": "./.adonisjs/server/*.js",
+    "#events/*": "./app/events/*.js",
+    "#middleware/*": "./app/middleware/*.js",
+    "#validators/*": "./app/validators/*.js",
+    "#providers/*": "./providers/*.js",
+    "#policies/*": "./app/policies/*.js",
+    "#abilities/*": "./app/abilities/*.js",
+    "#database/*": "./database/*.js",
+    "#start/*": "./start/*.js",
+    "#tests/*": "./tests/*.js",
+    "#transformers/*": "./app/transformers/*.js",
+    "#config/*": "./config/*.js"
+  },
+  "scripts": {
+    "start": "node bin/server.js",
+    "build": "node ace build",
+    "dev": "node ace serve --hmr",
+    "test": "node ace test",
+    "lint": "eslint .",
+    "format": "prettier --write .",
+    "typecheck": "tsc --noEmit",
+    "prepare": "vp config"
+  },
+  "dependencies": {
+    "@adonisjs/core": "^7.7.2",
+    "@seedcord/gateway": "^0.11.1",
+    "change-case": "^5.4.4",
+    "discord.js": "^14.28.1",
+    "envapt": "^9.2.0",
+    "reflect-metadata": "^0.2.2"
+  },
+  "devDependencies": {
+    "@adonisjs/assembler": "^8.6.2",
+    "@adonisjs/eslint-config": "^3.1.0",
+    "@adonisjs/prettier-config": "^1.5.0",
+    "@adonisjs/tsconfig": "^2.0.0",
+    "@japa/assert": "^4.2.0",
+    "@japa/plugin-adonisjs": "^5.2.0",
+    "@japa/runner": "^5.4.0",
+    "@poppinss/ts-exec": "^1.5.2",
+    "@seedcord/eslint-config": "^3.0.2",
+    "@types/node": "^26.6.11",
+    "eslint": "^10.16.0",
+    "hot-hook": "^1.1.0",
+    "jiti": "^2.7.0",
+    "pino-pretty": "^13.2.0",
+    "prettier": "^3.10.2",
+    "seedcord": "^0.24.3",
+    "typescript": "~6.0.3",
+    "vite-plus": "catalog:"
+  },
+  "bundleDependencies": [
+    "@adonisjs/core",
+    "reflect-metadata"
+  ],
+  "prettier": "@adonisjs/prettier-config",
+  "eslintConfig": {
+    "extends": "@adonisjs/eslint-config/app"
+  },
+  "devEngines": {
+    "packageManager": {
+      "name": "pnpm",
+      "version": "12.26.0",
+      "onFail": "download"
+    }
+  },
+  "hotHook": {
+    "boundaries": [
+      "./app/controllers/**/*.ts",
+      "./app/middleware/*.ts",
+      "./providers/seedcord/**/*.ts"
+    ]
+  }
+}

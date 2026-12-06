@@ -1,0 +1,18 @@
+{{#var commandFileName = string(name).snakeCase().ext('ts').toString()}}
+{{#var commandClassName = string(name).pascalCase().toString()}}
+
+{{{
+  exports({
+    to: app.providersPath('seedcord/commands', commandFileName)
+  })
+}}}
+import { BuilderComponent, RegisterCommand } from '@seedcord/gateway'
+
+@RegisterCommand()
+export class {{ commandClassName }}Command extends BuilderComponent<'command'> {
+  constructor() {
+    super('command')
+
+    this.instance.setName('{{ name }}').setDescription('{{ description }}')
+  }
+}

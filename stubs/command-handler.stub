@@ -1,0 +1,16 @@
+{{#var handlerFileName = string(name).snakeCase().ext('ts').toString()}}
+{{#var handlerClassName = string(name).pascalCase().toString()}}
+
+{{{
+  exports({
+    to: app.providersPath('seedcord/handlers', handlerFileName)
+  })
+}}}
+import { SlashRoute, SlashHandler } from '@seedcord/gateway'
+
+@SlashRoute('{{ name }}')
+export class {{ handlerClassName }}Handler extends SlashHandler<'{{ name }}'> {
+  async execute() {
+    await this.reply('Hello from {{ name }}!')
+  }
+}
